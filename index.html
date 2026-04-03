@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        table {
+            width: 90%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background: #fff;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f1f1f1;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .status {
+            padding: 6px 12px;
+            border-radius: 5px;
+            color: white;
+            font-size: 14px;
+        }
+
+        .progress {
+            background-color: #28a745;
+        }
+
+        .open {
+            background-color: #ffc107;
+            color: black;
+        }
+
+        .hold {
+            background-color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th>INVOICE</th>
+        <th>CUSTOMER</th>
+        <th>SHIP</th>
+        <th>PRICE</th>
+        <th>PURCHASED PRICE</th>
+        <th>STATUS</th>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>Shaoud Ahmed</td>
+        <td>Japan</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status progress">Progress</span></td>
+    </tr>
+
+    <tr>
+        <td>1002</td>
+        <td>Shaoud Ahmed</td>
+        <td>London</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+
+    <tr>
+        <td>1003</td>
+        <td>Shaoud Ahmed</td>
+        <td>London</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status hold">On hold</span></td>
+    </tr>
+
+    <tr>
+        <td>1004</td>
+        <td>Shaoud Ahmed</td>
+        <td>America</td>
+        <td>$3000</td>
+        <td>$1200</td>
+        <td><span class="status progress">Progress</span></td>
+    </tr>
+
+    <tr>
+        <td>1005</td>
+        <td>Shaoud Ahmed</td>
+        <td>Australia</td>
+        <td>$3000</td>
+        <td>$120</td>
+        <td><span class="status hold">On hold</span></td>
+    </tr>
+
+    <tr>
+        <td>1006</td>
+        <td>Shaoud Ahmed</td>
+        <td>America</td>
+        <td>$300</td>
+        <td>$1200</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+
+    <tr>
+        <td>1007</td>
+        <td>Shaoud Ahmed</td>
+        <td>Japan</td>
+        <td>$300</td>
+        <td>$100</td>
+        <td><span class="status open">Open</span></td>
+    </tr>
+
+    <tr>
+        <td>1008</td>
+        <td>Shaoud Ahmed</td>
+        <td>Japan</td>
+        <td>$2000</td>
+        <td>$200</td>
+        <td><span class="status progress">Progress</span></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
